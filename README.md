@@ -2,3 +2,61 @@
 Selected robotics projects video from Level one
 
 Learn, build and explore robotics
+
+
+- Project 01: Parallel vs Series LED connection
+- Project 02: LDR-button-LED connection
+- Project 03: Traffic light
+- Project 04: Bidirectional dc fan control using push buttons
+- Project 05: LDR motor control
+- Project 06: Dual LDR motor control
+- Project 07: Three key resistor applications
+- Project 08: Fritzing practice 1
+- Project 09: Fritzing practice 2
+- Project 10: Fritzing practice 3
+- Project 11: Fritzing practice 4
+- Project 12: Fritzing practice 5
+- Project 13: Light following robot
+- Project 14: Smart night alarm
+- Project 15: Distance alert
+- Project 16: Function in Arduino
+- Project 17: Internal structure of a servo motor
+- Project 18: Simple radar scanning
+- Project 19: Obstacle avoidance robot
+- Project 20: Light following robot with obstacle avoidance
+- Project 21: PWM fundamental
+- Project 22: DC motor speed factors
+- Project 23: LED brightness via PWM
+- Project 24: Fix floating pins
+- Project 25: PWM motor control
+- Project 26: millis vs delay
+- Project 27: Bounce vs Debounce
+- Project 28: Sensor processing technique
+- Project 29: Single vs averaged LDR reading
+- Project 30: TCRT5000 sensor project
+- Project 31: Simple Person counter
+- Project 32: LDR thteshold calibration
+- Project 33: TCRT5000 thteshold calibration
+- Project 34: Serial Plotter
+- Project 35: Sensor hysteresis
+- Project 36: Dead zone in sensors
+- Project 37: Adjustability in robot programming
+- Project 38: Analog values and map()
+- Project 39: Sound level meter
+- Project 40: Dynamic light threshold
+- Project 41: Motor speed and direction with dynamic threshold
+- Project 42: Motor controlwith dynamic distance threshold
+- Project 43: Potentiometer as a robot controller
+- Project 44: Potentiometer speed control
+- Project 45: Darkness threshold control with potentiometer
+- Project 46: Adjustable distance alarm
+- Project 47: Sound activated light
+- Project 48: Light and distance activated lamp
+- Project 49: Smart light with adjustable threshold
+- Project 50: Fritzing practice 6
+- Project 51: LED mode controller
+- Project 52: Light change detector
+- Project 53: Multi mode LED controller using potentiometer
+- Project 54: Light and sound change detector
+
+  more projects coming soon
