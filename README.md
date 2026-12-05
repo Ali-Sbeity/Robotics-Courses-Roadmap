@@ -4,7 +4,7 @@ Selected robotics projects video from Level one
 Learn, build and explore robotics
 
 
-- Project 01: Parallel vs Series LED connection
+- [Project 01: Parallel vs Series LED connection](https://youtu.be/6uUCTJMLNhs?si=9-C2dp9SxYzNXMbm)
 - Project 02: LDR-button-LED connection
 - Project 03: Traffic light
 - Project 04: Bidirectional dc fan control using push buttons
