@@ -4,6 +4,8 @@ Selected electronics/robotics projects video from Level one
 Learn, build and explore robotics
 
 
+##Section 1
+
 - [Project 01: Parallel vs Series LED connection](https://youtu.be/6uUCTJMLNhs?si=9-C2dp9SxYzNXMbm)
 - [Project 02: LDR-button-LED connection](https://youtu.be/o1dDYDTxLfQ?si=fSiggzdYNw5koWeR)
 - [Project 03: Traffic light](https://youtu.be/29FznHpXgMg?si=yItnDac12oVNmxtw)
@@ -17,6 +19,10 @@ Learn, build and explore robotics
 - [Project 11: Fritzing practice 4](https://youtu.be/zf2-_tnYZRg?si=Y1sbUWjOUEzdL1YM)
 - [Project 12: Fritzing practice 5](https://youtu.be/v8u6PbOOu1Y?si=1Rfe0_yh_i7Sxm56)
 - [Project 13: Light following robot](https://youtu.be/F5ZYrO1hJ7c?si=e2ADms0dch1NjLM2)
+
+
+##Section 2
+
 - [Project 14: Smart night alarm](https://youtu.be/vBEqx4ZzORI?si=SSYOzawqVimy2IlU)
 - [Project 15: Distance alert](https://youtu.be/pB3b331Hbmw?si=hnOlnh4pslcVtOLX)
 - [Project 16: Function in Arduino](https://youtu.be/qVBoV2dzYPQ?si=B3uDw9MPOSfCHulB)
@@ -24,6 +30,9 @@ Learn, build and explore robotics
 - [Project 18: Simple radar scanning](https://youtu.be/aRc2Rixn5JY?si=qZFoDpzIoxH_xS7-)
 - [Project 19: Obstacle avoidance robot](https://youtu.be/fxdlWsG-Lgs?si=EdprjBW54Q6F5V2I)
 - [Project 20: Light following robot with obstacle avoidance](https://youtu.be/wpidj1SVqqM?si=Ro5B6JARj5MrtcKv)
+
+##Section 3
+
 - [Project 21: PWM fundamental](https://youtu.be/G5oWZgilckA?si=B5JZ25OSUkOwG4xq)
 - [Project 22: DC motor speed factors](https://youtu.be/eCbbQ_b4HDI?si=q55qV6QYIPQPybae)
 - [Project 23: LED brightness via PWM](https://youtu.be/8-xETlEowPk?si=dieU1H-NqRS5JZXm)
