@@ -4,7 +4,7 @@ Selected electronics/robotics projects video from Level one
 Learn, build and explore robotics
 
 
-##Section 1
+## Section 1
 
 - [Project 01: Parallel vs Series LED connection](https://youtu.be/6uUCTJMLNhs?si=9-C2dp9SxYzNXMbm)
 - [Project 02: LDR-button-LED connection](https://youtu.be/o1dDYDTxLfQ?si=fSiggzdYNw5koWeR)
@@ -21,7 +21,7 @@ Learn, build and explore robotics
 - [Project 13: Light following robot](https://youtu.be/F5ZYrO1hJ7c?si=e2ADms0dch1NjLM2)
 
 
-##Section 2
+## Section 2
 
 - [Project 14: Smart night alarm](https://youtu.be/vBEqx4ZzORI?si=SSYOzawqVimy2IlU)
 - [Project 15: Distance alert](https://youtu.be/pB3b331Hbmw?si=hnOlnh4pslcVtOLX)
@@ -31,7 +31,7 @@ Learn, build and explore robotics
 - [Project 19: Obstacle avoidance robot](https://youtu.be/fxdlWsG-Lgs?si=EdprjBW54Q6F5V2I)
 - [Project 20: Light following robot with obstacle avoidance](https://youtu.be/wpidj1SVqqM?si=Ro5B6JARj5MrtcKv)
 
-##Section 3
+## Section 3
 
 - [Project 21: PWM fundamental](https://youtu.be/G5oWZgilckA?si=B5JZ25OSUkOwG4xq)
 - [Project 22: DC motor speed factors](https://youtu.be/eCbbQ_b4HDI?si=q55qV6QYIPQPybae)
